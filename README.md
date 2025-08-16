@@ -1,4 +1,4 @@
-# Component Assignment
+# React-component-development-assignment
 
 This project contains two reusable React components, `InputField` and `DataTable`, built with Vite, TypeScript, Tailwind CSS, and documented with Storybook.
 
@@ -21,7 +21,18 @@ This project contains two reusable React components, `InputField` and `DataTable
 ### Installation
 
 1.  Clone the repository.
-2.  Install dependencies:
+
+    ```bash
+    git clone https://github.com/Sachin27182003/React-component-development-assignment.git
+    ```
+
+2. move to directory.
+
+    ```bash
+    cd React-component-development-assignment
+    ```
+
+3.  Install dependencies:
 
     ```bash
     npm install
@@ -133,13 +144,13 @@ The components support dark mode out of the box using Tailwind's `dark` class. T
 
 ## Deploying Storybook
 
-To deploy the Storybook, you can use services like Chromatic or Vercel.
+The Storybook for this project is deployed on **Vercel** for easy access and review.  
+🔗 [Preview Storybook here](https://react-component-development-assignm-alpha.vercel.app/?path=/story/components-datatable--default)
 
-### Chromatic
+---
 
-Chromatic is a great tool for deploying Storybook. You can find more information on how to set it up [here](https://www.chromatic.com/docs/storybook).
+This project is built with ❤️ using React, TypeScript, and Tailwind CSS.  
+Thank you for visiting! Feel free to explore the components in Storybook and use them in your projects. Happy coding! 🚀
 
-### Vercel
 
-You can also deploy Storybook to Vercel. You will need to configure the build command to `npm run build-storybook` and the output directory to `storybook-static`.
-# React-component-development-assignment
+
